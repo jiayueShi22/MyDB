@@ -1,10 +1,10 @@
-package top.guoziyang.mydb.transport;
+package top.shijiayue.mydb.transport;
 
 import java.util.Arrays;
 
 import com.google.common.primitives.Bytes;
 
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.common.Error;
 
 //若 flag 为 0，表示发送的是数据，那么 data 即为这份数据本身；
 // 如果 flag 为 1，表示发送的是错误，data 是 Exception.getMessage() 的错误提示信息

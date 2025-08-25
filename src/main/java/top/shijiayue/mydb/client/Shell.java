@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.client;
+package top.shijiayue.mydb.client;
 
 import java.util.Scanner;
 

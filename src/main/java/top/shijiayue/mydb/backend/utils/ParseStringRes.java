@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.utils;
+package top.shijiayue.mydb.backend.utils;
 
 public class ParseStringRes {
     public String str;

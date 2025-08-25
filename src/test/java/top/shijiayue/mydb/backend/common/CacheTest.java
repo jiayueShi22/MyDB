@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.common;
+package top.shijiayue.mydb.backend.common;
 
 import java.security.SecureRandom;
 import java.util.Random;
@@ -6,8 +6,8 @@ import java.util.concurrent.CountDownLatch;
 
 import org.junit.Test;
 
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.common.Error;
 //对缓存（Cache）系统的并发压力测试代码，
 // 专门用于验证你之前实现的 AbstractCache 缓存机制是否在高并发条件下仍然稳定可靠。
 public class CacheTest {

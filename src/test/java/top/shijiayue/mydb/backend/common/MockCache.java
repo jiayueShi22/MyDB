@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.common;
+package top.shijiayue.mydb.backend.common;
 
 public class MockCache extends AbstractCache<Long> {
    // 类继承了 AbstractCache<Long>

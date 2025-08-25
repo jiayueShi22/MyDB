@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.dm.page;
+package top.shijiayue.mydb.backend.dm.page;
 //（最底层：单个内存页）
 public interface Page {
     void lock();

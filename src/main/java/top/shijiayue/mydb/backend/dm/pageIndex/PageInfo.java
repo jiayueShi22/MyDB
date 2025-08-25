@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.dm.pageIndex;
+package top.shijiayue.mydb.backend.dm.pageIndex;
 
 public class PageInfo {
     public int pgno;//页号

@@ -1,13 +1,13 @@
-package top.guoziyang.mydb.backend.dm.pageCache;
+package top.shijiayue.mydb.backend.dm.pageCache;
 
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.RandomAccessFile;
 import java.nio.channels.FileChannel;
 
-import top.guoziyang.mydb.backend.dm.page.Page;
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.dm.page.Page;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.common.Error;
 //接口（中层：页缓存池）
 public interface PageCache {
     

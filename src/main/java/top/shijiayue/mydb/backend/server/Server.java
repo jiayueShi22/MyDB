@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.server;
+package top.shijiayue.mydb.backend.server;
 
 import java.io.IOException;
 import java.net.InetSocketAddress;
@@ -8,11 +8,11 @@ import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-import top.guoziyang.mydb.backend.tbm.TableManager;
-import top.guoziyang.mydb.transport.Encoder;
-import top.guoziyang.mydb.transport.Package;
-import top.guoziyang.mydb.transport.Packager;
-import top.guoziyang.mydb.transport.Transporter;
+import top.shijiayue.mydb.backend.tbm.TableManager;
+import top.shijiayue.mydb.transport.Encoder;
+import top.shijiayue.mydb.transport.Package;
+import top.shijiayue.mydb.transport.Packager;
+import top.shijiayue.mydb.transport.Transporter;
 
 // MYDB 服务端的完整实现，包括服务器启动、监听连接、处理请求等
 public class Server {

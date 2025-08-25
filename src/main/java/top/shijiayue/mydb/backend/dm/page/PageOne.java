@@ -1,9 +1,9 @@
-package top.guoziyang.mydb.backend.dm.page;
+package top.shijiayue.mydb.backend.dm.page;
 
 import java.util.Arrays;
 
-import top.guoziyang.mydb.backend.dm.pageCache.PageCache;
-import top.guoziyang.mydb.backend.utils.RandomUtil;
+import top.shijiayue.mydb.backend.dm.pageCache.PageCache;
+import top.shijiayue.mydb.backend.utils.RandomUtil;
 
 /**
  * 特殊管理第一页

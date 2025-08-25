@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.dm.logger;
+package top.shijiayue.mydb.backend.dm.logger;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -7,9 +7,9 @@ import java.io.RandomAccessFile;
 import java.nio.ByteBuffer;
 import java.nio.channels.FileChannel;
 
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.backend.utils.Parser;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.backend.utils.Parser;
+import top.shijiayue.mydb.common.Error;
 
 public interface Logger {
     void log(byte[] data); // 写入一条日志

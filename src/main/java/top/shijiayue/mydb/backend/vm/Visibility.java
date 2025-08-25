@@ -1,6 +1,6 @@
-package top.guoziyang.mydb.backend.vm;
+package top.shijiayue.mydb.backend.vm;
 
-import top.guoziyang.mydb.backend.tm.TransactionManager;
+import top.shijiayue.mydb.backend.tm.TransactionManager;
 
 //负责判断一条记录对某个事务是否可见，以及是否发生了版本跳跃（Version Skip）。
 public class Visibility {

@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.tbm;
+package top.shijiayue.mydb.backend.tbm;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -6,8 +6,8 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.StandardCopyOption;
 
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.common.Error;
 
 // 记录第一个表的uid
 public class Booter {

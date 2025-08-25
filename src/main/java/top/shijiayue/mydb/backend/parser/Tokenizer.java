@@ -1,6 +1,6 @@
-package top.guoziyang.mydb.backend.parser;
+package top.shijiayue.mydb.backend.parser;
 
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.common.Error;
 //Tokenizer 是 SQL 字符串的“分词器”，
 // 把输入的一整段 SQL 拆成一个个有意义的词（token），供 Parser 逐个读取使用。
 //跳过空格

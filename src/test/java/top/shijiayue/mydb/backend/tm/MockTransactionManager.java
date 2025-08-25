@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.tm;
+package top.shijiayue.mydb.backend.tm;
 //用于测试上层模块用。
 public class MockTransactionManager implements TransactionManager {
 //是一个 假的 TM 实现类，主要目的是：

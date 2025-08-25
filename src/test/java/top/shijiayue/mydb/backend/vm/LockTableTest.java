@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.vm;
+package top.shijiayue.mydb.backend.vm;
 
 import static org.junit.Assert.assertThrows;
 
@@ -6,7 +6,7 @@ import java.util.concurrent.locks.Lock;
 
 import org.junit.Test;
 
-import top.guoziyang.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.backend.utils.Panic;
 
 public class LockTableTest {
 

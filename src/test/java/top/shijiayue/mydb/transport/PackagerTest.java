@@ -1,11 +1,11 @@
-package top.guoziyang.mydb.transport;
+package top.shijiayue.mydb.transport;
 
 import java.net.ServerSocket;
 import java.net.Socket;
 
 import org.junit.Test;
 
-import top.guoziyang.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.backend.utils.Panic;
 
 public class PackagerTest {
     @Test

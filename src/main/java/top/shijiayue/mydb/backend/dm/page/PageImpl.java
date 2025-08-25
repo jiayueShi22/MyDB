@@ -1,9 +1,9 @@
-package top.guoziyang.mydb.backend.dm.page;
+package top.shijiayue.mydb.backend.dm.page;
 
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 
-import top.guoziyang.mydb.backend.dm.pageCache.PageCache;
+import top.shijiayue.mydb.backend.dm.pageCache.PageCache;
 //PageImpl 对象 = 8 KB 数据 + 锁 + 脏标志 + 自己的 PageCache 归属。
 //PageImpl存储在内存中 也就是缓存中
 public class PageImpl implements Page {

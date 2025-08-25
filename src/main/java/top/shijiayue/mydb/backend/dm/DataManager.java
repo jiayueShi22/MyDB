@@ -1,10 +1,10 @@
-package top.guoziyang.mydb.backend.dm;
+package top.shijiayue.mydb.backend.dm;
 
-import top.guoziyang.mydb.backend.dm.dataItem.DataItem;
-import top.guoziyang.mydb.backend.dm.logger.Logger;
-import top.guoziyang.mydb.backend.dm.page.PageOne;
-import top.guoziyang.mydb.backend.dm.pageCache.PageCache;
-import top.guoziyang.mydb.backend.tm.TransactionManager;
+import top.shijiayue.mydb.backend.dm.dataItem.DataItem;
+import top.shijiayue.mydb.backend.dm.logger.Logger;
+import top.shijiayue.mydb.backend.dm.page.PageOne;
+import top.shijiayue.mydb.backend.dm.pageCache.PageCache;
+import top.shijiayue.mydb.backend.tm.TransactionManager;
 
 // DataManager 接口是整个 MYDB 读写数据的「顶层入口」，是数据库对上提供的核心操作 API。
 public interface DataManager {

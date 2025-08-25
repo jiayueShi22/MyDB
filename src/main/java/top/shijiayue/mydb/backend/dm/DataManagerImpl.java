@@ -1,19 +1,19 @@
-package top.guoziyang.mydb.backend.dm;
+package top.shijiayue.mydb.backend.dm;
 
-import top.guoziyang.mydb.backend.common.AbstractCache;
-import top.guoziyang.mydb.backend.dm.dataItem.DataItem;
-import top.guoziyang.mydb.backend.dm.dataItem.DataItemImpl;
-import top.guoziyang.mydb.backend.dm.logger.Logger;
-import top.guoziyang.mydb.backend.dm.page.Page;
-import top.guoziyang.mydb.backend.dm.page.PageOne;
-import top.guoziyang.mydb.backend.dm.page.PageX;
-import top.guoziyang.mydb.backend.dm.pageCache.PageCache;
-import top.guoziyang.mydb.backend.dm.pageIndex.PageIndex;
-import top.guoziyang.mydb.backend.dm.pageIndex.PageInfo;
-import top.guoziyang.mydb.backend.tm.TransactionManager;
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.backend.utils.Types;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.common.AbstractCache;
+import top.shijiayue.mydb.backend.dm.dataItem.DataItem;
+import top.shijiayue.mydb.backend.dm.dataItem.DataItemImpl;
+import top.shijiayue.mydb.backend.dm.logger.Logger;
+import top.shijiayue.mydb.backend.dm.page.Page;
+import top.shijiayue.mydb.backend.dm.page.PageOne;
+import top.shijiayue.mydb.backend.dm.page.PageX;
+import top.shijiayue.mydb.backend.dm.pageCache.PageCache;
+import top.shijiayue.mydb.backend.dm.pageIndex.PageIndex;
+import top.shijiayue.mydb.backend.dm.pageIndex.PageInfo;
+import top.shijiayue.mydb.backend.tm.TransactionManager;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.backend.utils.Types;
+import top.shijiayue.mydb.common.Error;
 
 public class DataManagerImpl extends AbstractCache<DataItem> implements DataManager {
 //这些组件共同支撑数据库的插入、查询、事务与崩溃恢复。

@@ -1,7 +1,7 @@
-package top.guoziyang.mydb.client;
+package top.shijiayue.mydb.client;
 
-import top.guoziyang.mydb.transport.Package;
-import top.guoziyang.mydb.transport.Packager;
+import top.shijiayue.mydb.transport.Package;
+import top.shijiayue.mydb.transport.Packager;
 
 public class RoundTripper {
     private Packager packager;

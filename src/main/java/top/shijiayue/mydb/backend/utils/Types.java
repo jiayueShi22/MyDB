@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.utils;
+package top.shijiayue.mydb.backend.utils;
 
 public class Types {
     public static long addressToUid(int pgno, short offset) {

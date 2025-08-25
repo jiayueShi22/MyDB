@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.dm;
+package top.shijiayue.mydb.backend.dm;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -6,9 +6,9 @@ import java.util.Random;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 
-import top.guoziyang.mydb.backend.common.SubArray;
-import top.guoziyang.mydb.backend.dm.dataItem.DataItem;
-import top.guoziyang.mydb.backend.dm.dataItem.MockDataItem;
+import top.shijiayue.mydb.backend.common.SubArray;
+import top.shijiayue.mydb.backend.dm.dataItem.DataItem;
+import top.shijiayue.mydb.backend.dm.dataItem.MockDataItem;
 
 public class MockDataManager implements DataManager {
 

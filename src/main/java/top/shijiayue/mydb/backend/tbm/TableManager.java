@@ -1,14 +1,14 @@
-package top.guoziyang.mydb.backend.tbm;
+package top.shijiayue.mydb.backend.tbm;
 
-import top.guoziyang.mydb.backend.dm.DataManager;
-import top.guoziyang.mydb.backend.parser.statement.Begin;
-import top.guoziyang.mydb.backend.parser.statement.Create;
-import top.guoziyang.mydb.backend.parser.statement.Delete;
-import top.guoziyang.mydb.backend.parser.statement.Insert;
-import top.guoziyang.mydb.backend.parser.statement.Select;
-import top.guoziyang.mydb.backend.parser.statement.Update;
-import top.guoziyang.mydb.backend.utils.Parser;
-import top.guoziyang.mydb.backend.vm.VersionManager;
+import top.shijiayue.mydb.backend.dm.DataManager;
+import top.shijiayue.mydb.backend.parser.statement.Begin;
+import top.shijiayue.mydb.backend.parser.statement.Create;
+import top.shijiayue.mydb.backend.parser.statement.Delete;
+import top.shijiayue.mydb.backend.parser.statement.Insert;
+import top.shijiayue.mydb.backend.parser.statement.Select;
+import top.shijiayue.mydb.backend.parser.statement.Update;
+import top.shijiayue.mydb.backend.utils.Parser;
+import top.shijiayue.mydb.backend.vm.VersionManager;
 
 public interface TableManager {
     BeginRes begin(Begin begin);

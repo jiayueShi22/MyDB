@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.common;
+package top.shijiayue.mydb.common;
 
 public class Error {
     // common

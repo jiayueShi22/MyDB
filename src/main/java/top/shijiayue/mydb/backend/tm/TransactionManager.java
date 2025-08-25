@@ -1,4 +1,4 @@
-package top.guoziyang.mydb.backend.tm;
+package top.shijiayue.mydb.backend.tm;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -7,8 +7,8 @@ import java.io.RandomAccessFile;
 import java.nio.ByteBuffer;
 import java.nio.channels.FileChannel;
 
-import top.guoziyang.mydb.backend.utils.Panic;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.utils.Panic;
+import top.shijiayue.mydb.common.Error;
 
 //TransactionManager（事务管理器）会创建并保存一个磁盘文件，用来记录所有事务的编号（XID）和它们当前的状态（
 //给这个事务分配一个编号--XID），并记录每个事务的状态（是否已经提交、是否已经回滚）。

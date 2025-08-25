@@ -1,11 +1,11 @@
-package top.guoziyang.mydb.backend.dm.pageIndex;
+package top.shijiayue.mydb.backend.dm.pageIndex;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 
-import top.guoziyang.mydb.backend.dm.pageCache.PageCache;
+import top.shijiayue.mydb.backend.dm.pageCache.PageCache;
 
 //PageIndex 是针对整个数据库的所有页面的！
 //数据库里只维护一个全局唯一的 PageIndex；

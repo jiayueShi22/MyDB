@@ -1,21 +1,21 @@
-package top.guoziyang.mydb.backend.parser;
+package top.shijiayue.mydb.backend.parser;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import top.guoziyang.mydb.backend.parser.statement.Abort;
-import top.guoziyang.mydb.backend.parser.statement.Begin;
-import top.guoziyang.mydb.backend.parser.statement.Commit;
-import top.guoziyang.mydb.backend.parser.statement.Create;
-import top.guoziyang.mydb.backend.parser.statement.Delete;
-import top.guoziyang.mydb.backend.parser.statement.Drop;
-import top.guoziyang.mydb.backend.parser.statement.Insert;
-import top.guoziyang.mydb.backend.parser.statement.Select;
-import top.guoziyang.mydb.backend.parser.statement.Show;
-import top.guoziyang.mydb.backend.parser.statement.SingleExpression;
-import top.guoziyang.mydb.backend.parser.statement.Update;
-import top.guoziyang.mydb.backend.parser.statement.Where;
-import top.guoziyang.mydb.common.Error;
+import top.shijiayue.mydb.backend.parser.statement.Abort;
+import top.shijiayue.mydb.backend.parser.statement.Begin;
+import top.shijiayue.mydb.backend.parser.statement.Commit;
+import top.shijiayue.mydb.backend.parser.statement.Create;
+import top.shijiayue.mydb.backend.parser.statement.Delete;
+import top.shijiayue.mydb.backend.parser.statement.Drop;
+import top.shijiayue.mydb.backend.parser.statement.Insert;
+import top.shijiayue.mydb.backend.parser.statement.Select;
+import top.shijiayue.mydb.backend.parser.statement.Show;
+import top.shijiayue.mydb.backend.parser.statement.SingleExpression;
+import top.shijiayue.mydb.backend.parser.statement.Update;
+import top.shijiayue.mydb.backend.parser.statement.Where;
+import top.shijiayue.mydb.common.Error;
 
 public class Parser {
     public static Object Parse(byte[] statement) throws Exception {
